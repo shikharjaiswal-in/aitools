@@ -138,3 +138,7 @@
 	path = automation/nod
 	url = https://github.com/n8n-io/nod.git
 	shallow = true
+[submodule "testing/chrome-devtools-mcp"]
+	path = testing/chrome-devtools-mcp
+	url = https://github.com/ChromeDevTools/chrome-devtools-mcp.git
+	shallow = true
