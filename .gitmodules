@@ -142,3 +142,7 @@
 	path = testing/chrome-devtools-mcp
 	url = https://github.com/ChromeDevTools/chrome-devtools-mcp.git
 	shallow = true
+[submodule "local/llmfit"]
+	path = local/llmfit
+	url = https://github.com/AlexsJones/llmfit.git
+	shallow = true
