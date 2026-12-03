@@ -146,3 +146,7 @@
 	path = local/llmfit
 	url = https://github.com/AlexsJones/llmfit.git
 	shallow = true
+[submodule "testing/mobilerun"]
+	path = testing/mobilerun
+	url = https://github.com/droidrun/mobilerun.git
+	shallow = true
