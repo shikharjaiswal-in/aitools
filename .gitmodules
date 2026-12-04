@@ -150,3 +150,11 @@
 	path = testing/mobilerun
 	url = https://github.com/droidrun/mobilerun.git
 	shallow = true
+[submodule "automation/agent-s"]
+	path = automation/agent-s
+	url = https://github.com/simular-ai/Agent-S.git
+	shallow = true
+[submodule "automation/browser-use"]
+	path = automation/browser-use
+	url = https://github.com/browser-use/browser-use.git
+	shallow = true
