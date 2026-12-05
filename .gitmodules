@@ -162,3 +162,11 @@
 	path = workflow/claude-code-router
 	url = https://github.com/musistudio/claude-code-router.git
 	shallow = true
+[submodule "security/pqaudit"]
+	path = security/pqaudit
+	url = https://github.com/PQCWorld/pqaudit.git
+	shallow = true
+[submodule "security/age"]
+	path = security/age
+	url = https://github.com/FiloSottile/age.git
+	shallow = true
