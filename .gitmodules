@@ -170,3 +170,11 @@
 	path = security/age
 	url = https://github.com/FiloSottile/age.git
 	shallow = true
+[submodule "security/agent-scan"]
+	path = security/agent-scan
+	url = https://github.com/snyk/agent-scan.git
+	shallow = true
+[submodule "security/canarytokens"]
+	path = security/canarytokens
+	url = https://github.com/thinkst/canarytokens.git
+	shallow = true
