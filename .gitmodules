@@ -178,3 +178,7 @@
 	path = security/canarytokens
 	url = https://github.com/thinkst/canarytokens.git
 	shallow = true
+[submodule "security/safe-chain"]
+	path = security/safe-chain
+	url = https://github.com/AikidoSec/safe-chain.git
+	shallow = true

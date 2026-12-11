@@ -69,6 +69,7 @@ Audit your code and the skills you install.
 
 | Tool | What it does | Licence | Stars | Install |
 |---|---|---|---|---|
+| [**Safe Chain**](https://github.com/AikidoSec/safe-chain)<br><sub>by Aikido</sub> | Checks every npm, pnpm, yarn, bun, pip, uv or poetry install (deep dependencies too) against a malware feed through a local proxy, and holds back versions published in the last 48 hours. Free, no token. AGPL-3.0 (commercial licence also offered). | see repo |  | `curl -fsSL https://github.com/AikidoSec/safe-chain/releases/download/1.5.31/install-safe-chain.sh -o /tmp/install-safe-chain.sh && sh /tmp/install-safe-chain.sh   (verify the SHA-256 from the README first)`<br>`npm safe-chain-verify   (after restarting the terminal)` |
 | [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox)<br><sub>by Agentic AI Foundation</sub> | Runs AI agents like Claude Code in isolated sandboxes on Docker or Kubernetes. Its Credential Vault keeps real keys outside: the agent sees fake values and the real auth header is injected on allowed outbound requests. | Apache-2.0 | 18.2k | `uvx opensandbox-server init-config ~/.sandbox.toml --example docker && uvx opensandbox-server`<br>`pip install opensandbox-mcp   (connect to Claude Code or Cursor)` |
 | [**Open Code Review**](https://github.com/alibaba/open-code-review)<br><sub>by Alibaba</sub> | Alibaba's internal AI code reviewer, open-sourced: reads your Git changes or whole files and leaves line-level comments, with built-in rules for SQL injection, XSS and crashes. CLI or skills for Claude Code, Cursor, Codex. | Apache-2.0 | 58.5k | `npm install -g @alibaba-group/open-code-review && ocr config provider && ocr review`<br>`npx skills add alibaba/open-code-review   (skills for Claude Code, Cursor, Codex)` |
 | [**Claude BugHunter**](https://github.com/elementalsouls/Claude-BugHunter)<br><sub>by elementalsouls (Sachin Sharma)</sub> | Skill bundle that turns Claude Code into a bug-bounty researcher: 83 skills and 15 commands built from 681 disclosed reports across 24 bug classes. Use on apps you own or are authorized to test. | MIT | 36k | `/plugin marketplace add elementalsouls/Claude-BugHunter`<br>`/plugin install claude-bughunter@elementalsouls` |
@@ -130,7 +131,7 @@ Run open models on your own machine so private data never leaves it.
 |---|---|---|---|---|
 | [**llmfit**](https://github.com/AlexsJones/llmfit)<br><sub>by AlexsJones</sub> | One command that checks your CPU, RAM and GPU and shows which open models will run well on your machine; pairs with Ollama, LM Studio, llama.cpp and MLX to run them offline. | MIT | 39.6k | `winget install --exact --id AlexsJones.llmfit   (macOS/Linux: brew install AlexsJones/llmfit/llmfit; any OS: uv tool install -U llmfit), then run: llmfit` |
 
-<sub>46 tools · numbers from the GitHub API, synced 2026-12-07. Each linked folder is a git submodule pinned to the last checked commit.</sub>
+<sub>47 tools · numbers from the GitHub API, synced 2026-12-11. Each linked folder is a git submodule pinned to the last checked commit.</sub>
 <!-- tools:end -->
 
 ## Get the code
