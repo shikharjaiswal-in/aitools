@@ -182,3 +182,7 @@
 	path = security/safe-chain
 	url = https://github.com/AikidoSec/safe-chain.git
 	shallow = true
+[submodule "local/magnitude"]
+	path = local/magnitude
+	url = https://github.com/magnitudedev/magnitude.git
+	shallow = true
