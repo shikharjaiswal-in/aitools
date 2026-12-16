@@ -186,3 +186,7 @@
 	path = local/magnitude
 	url = https://github.com/magnitudedev/magnitude.git
 	shallow = true
+[submodule "security/decepticon"]
+	path = security/decepticon
+	url = https://github.com/BitterSecurity/Decepticon.git
+	shallow = true
