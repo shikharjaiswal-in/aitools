@@ -190,3 +190,15 @@
 	path = security/decepticon
 	url = https://github.com/BitterSecurity/Decepticon.git
 	shallow = true
+[submodule "automation/opensky"]
+	path = automation/opensky
+	url = https://github.com/saadkamal/opensky.git
+	shallow = true
+[submodule "automation/freefall"]
+	path = automation/freefall
+	url = https://github.com/walidboulanouar/freefall.git
+	shallow = true
+[submodule "automation/deskdive"]
+	path = automation/deskdive
+	url = https://github.com/lymvista/DeskDive.git
+	shallow = true
