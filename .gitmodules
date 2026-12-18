@@ -202,3 +202,7 @@
 	path = automation/deskdive
 	url = https://github.com/lymvista/DeskDive.git
 	shallow = true
+[submodule "design/cinetic"]
+	path = design/cinetic
+	url = https://github.com/Leonxlnx/cinetic.git
+	shallow = true
